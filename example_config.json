@@ -1,0 +1,55 @@
+{
+  "target_directory": "/path/to/files",
+  "file_filter": {
+    "extensions": [".txt", ".jpg"],
+    "min_size": 1024,
+    "max_size": 1048576,
+    "include_hidden": false,
+    "include_readonly": true
+  },
+  "string_edit_operations": [
+    {
+      "type": "TRIM"
+    },
+    {
+      "type": "CASE_CONVERT",
+      "case_type": "LOWER"
+    },
+    {
+      "type": "REPLACE",
+      "replace_old": "old",
+      "replace_new": "new",
+      "replace_first_only": false
+    }
+  ],
+  "regex_replace_operation": {
+    "pattern": "(\\d{4})-(\\d{2})-(\\d{2})",
+    "replacement": "$2/$3/$1"
+  },
+  "serialize_params": {
+    "start": 1,
+    "step": 1,
+    "pad_width": 4,
+    "pad_char": "0",
+    "prefix": "file_",
+    "suffix": ""
+  },
+  "randomize_params": {
+    "type": "STRING",
+    "length": 8,
+    "include_uppercase": true,
+    "include_lowercase": true,
+    "include_numbers": true,
+    "include_symbols": false
+  },
+  "timestamp_params": {
+    "source": "MODIFICATION",
+    "format": "%Y%m%d_%H%M%S"
+  },
+  "operation_options": {
+    "preview_only": false,
+    "conflict_resolution": "AUTO_RENAME",
+    "create_backup": true,
+    "backup_file": ""
+  }
+}
