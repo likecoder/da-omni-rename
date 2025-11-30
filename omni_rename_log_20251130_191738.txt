@@ -1,0 +1,7 @@
+OmniRename Operation Log
+Generated on: 2025-11-30 19:17:38
+--------------------------------------------------------------------------------
+2025-11-30 19:16:56: .\cmakelists (1).txt -> .\CMAKELISTS (2).TXT
+2025-11-30 19:16:56: .\omnirename.exe -> .\OMNIRENAME (1).EXE
+2025-11-30 19:16:56: .\omni_rename_log_20251130_191609.txt -> .\OMNI_RENAME_LOG_20251130_191609 (1).TXT
+2025-11-30 19:16:56: .\readme (1).md -> .\README (2).MD
